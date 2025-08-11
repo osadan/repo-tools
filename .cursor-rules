@@ -1,0 +1,8 @@
+# Go Project Rules
+- Follow Go conventions and idioms
+- Use gofmt and goimports for formatting
+- Handle all errors explicitly
+- Write tests for public functions
+- Keep functions small and focused
+- Use meaningful names for variables and functions
+- Follow standard Go project layout
